@@ -1,8 +1,10 @@
- <div align="center">
+<div align="center">
 
-<img src="https://veylity.com/logo.png" width="110" alt="Veylity">
-
-# Veylity
+<h1>
+  <img src="https://veylity.com/logo.png" width="110" alt="Veylity">
+  <br>
+  Veylity
+</h1>
 
 ### Your activity. Everywhere.
 
