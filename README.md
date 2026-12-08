@@ -10,7 +10,7 @@
 
 ![Status](https://img.shields.io/badge/Status-Alpha-8959e8)
 ![Platform](https://img.shields.io/badge/Platform-Windows-8959e8)
-![Version](https://img.shields.io/github/v/tag/Veylity/releases?color=8959e8&label=Version)
+![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Frepos%2FVeylity%2Freleases%2Freleases&query=%24%5B0%5D.tag_name&label=Version&color=8959e8)
 
 [Official Website](https://veylity.com) · [Downloads](https://github.com/Veylity/releases/releases) · [Contact](mailto:contact@veylity.com)
 
